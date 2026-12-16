@@ -4,6 +4,7 @@ Next version
 	* groupC now treats any group size smaller than one as one.
 	* Open compressed files in binary mode for the async *FromFile/*ToFile
 	helpers.
+	* Fix compressAndCheckLength test failing on very short inputs (#12).
 
 Version 0.0.14.0 2024-02-16 by luispedro
 	* Data.Conduit.Lzma2: Incorporate Data.Conduit.Lzma2 (adapted from
