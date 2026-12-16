@@ -1,4 +1,4 @@
-Next version
+Version 0.0.15.0 2026-12-16 by luispedro
 	* asyncMapC and unorderedAsyncMapC now use the number of available
 	processors when passed a thread count less than or equal to zero.
 	* groupC now treats any group size smaller than one as one.
